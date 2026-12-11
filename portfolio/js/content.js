@@ -13,7 +13,7 @@ window.SITE = {
   github: "mo-ebrahim-dawood",
   links: {
     github: "https://github.com/mo-ebrahim-dawood",
-    linkedin: "https://www.linkedin.com/in/mohmed-dawood-374455352",
+    linkedin: "https://www.linkedin.com/in/mohamed-ebrahim-dawood",
     email: "mo.ebrahim.dawood@gmail.com",
   },
 
